@@ -6,7 +6,7 @@ Me gusta programar, fan de los videojuegos y la guitarra, estoy dispuesto a apre
 <h2>Tecnologías que manejo:</h2>
 
 
-👉 Javascript 👉 Html 👉 Css 👉 React 👉 ContextAPI 👉 Redux 👉 NextJs 👉 Astro 👉 Strapi 👉 NodeJS 👉 Express 👉 MongoDB y Mongoose 👉 PostgreSQL y Sequelize
+👉 TypeScript 👉 Html 👉 CSS 👉 Tailwind 👉 React 👉 React Native 👉 NextJs 👉 Zustand  👉 Astro 👉 Strapi 👉 NodeJS 👉 MongoDB y Mongoose 👉 PostgreSQL y Prisma 👉 NestJS
 
 <h2>Correo personal:</h2>
-expedo360@outlook.com
+juanmadev@icloud.com
