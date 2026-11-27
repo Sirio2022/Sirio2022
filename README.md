@@ -75,10 +75,10 @@ Aquí tienes las herramientas y tecnologías con las que doy vida a mis proyecto
 
 Si quieres colaborar en un proyecto, hablar de desarrollo, videojuegos o música, ¡no dudes en contactarme!
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-juanmadev.com-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://juanmadev.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20%C3%81lvarez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juanmanuelalvarezb)
-[![Email](https://img.shields.io/badge/Email-juanmadev%40icloud.com-EA4335?style=for-the-badge&logo=icloud&logoColor=white)](mailto:juanmadev@icloud.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Sirio2022-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sirio2022)
+[![Portafolio](https://img.shields.io/badge/Portafolio-juanmadev.com-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white&v=3)](https://juanmadev.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Alvarez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&v=3)](https://www.linkedin.com/in/juanmanuelalvarezb)
+[![Email](https://img.shields.io/badge/Email-juanmadev%40icloud.com-EA4335?style=for-the-badge&v=3)](mailto:juanmadev@icloud.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Sirio2022-181717?style=for-the-badge&logo=github&logoColor=white&v=3)](https://github.com/Sirio2022)
 
 <!-- Banner Inferior -->
 <div align="center">
