@@ -16,11 +16,11 @@
 
 ¡Hola! Soy **Juan Manuel Alvarez**, un **Desarrollador FullStack** apasionado por construir soluciones digitales modernas, escalables y con una gran experiencia de usuario.
 
-* 🚀 **Enfoque:** Desarrollo web y móvil de extremo a extremo (Frontend & Backend).
-* 🌱 **Mentalidad:** Siempre dispuesto a aprender nuevas tecnologías día a día y aportar valor en el universo de las TI.
-* 🎮 **Tiempo libre:** Cuando no estoy escribiendo código, seguro me encuentras explorando mundos en algún videojuego o tocando la guitarra 🎸.
-* 🌐 **Portafolio:** Mira mis proyectos en [juanmadev.com](https://juanmadev.com).
-* 📫 **Contáctame:** Escríbeme directamente a [juanmadev@icloud.com](mailto:juanmadev@icloud.com).
+- 🚀 **Enfoque:** Desarrollo web y móvil de extremo a extremo (Frontend & Backend).
+- 🌱 **Mentalidad:** Siempre dispuesto a aprender nuevas tecnologías día a día y aportar valor en el universo de las TI.
+- 🎮 **Tiempo libre:** Cuando no estoy escribiendo código, seguro me encuentras explorando mundos en algún videojuego o tocando la guitarra 🎸.
+- 🌐 **Portafolio:** Mira mis proyectos en [juanmadev.com](https://juanmadev.com).
+- 📫 **Contáctame:** Escríbeme directamente a [juanmadev@icloud.com](mailto:juanmadev@icloud.com).
 
 ---
 
@@ -29,6 +29,7 @@
 Aquí tienes las herramientas y tecnologías con las que doy vida a mis proyectos:
 
 #### 🎨 Frontend & Móvil
+
 <p align="left">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
@@ -42,6 +43,7 @@ Aquí tienes las herramientas y tecnologías con las que doy vida a mis proyecto
 </p>
 
 #### ⚙️ Backend & CMS
+
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
@@ -49,6 +51,7 @@ Aquí tienes las herramientas y tecnologías con las que doy vida a mis proyecto
 </p>
 
 #### 🗄️ Bases de Datos & ORMs
+
 <p align="left">
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
@@ -75,10 +78,12 @@ Aquí tienes las herramientas y tecnologías con las que doy vida a mis proyecto
 
 Si quieres colaborar en un proyecto, hablar de desarrollo, videojuegos o música, ¡no dudes en contactarme!
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-juanmadev.com-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white&v=3)](https://juanmadev.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan%20Manuel%20Alvarez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&v=3)](https://www.linkedin.com/in/juanmanuelalvarezb)
-[![Email](https://img.shields.io/badge/Email-juanmadev%40icloud.com-EA4335?style=for-the-badge&v=3)](mailto:juanmadev@icloud.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Sirio2022-181717?style=for-the-badge&logo=github&logoColor=white&v=3)](https://github.com/Sirio2022)
+<p align="center">
+  <a href="https://juanmadev.com">🌐 Portafolio</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/juanmanuelalvarezb">💼 LinkedIn</a> &nbsp;|&nbsp;
+  <a href="mailto:juanmadev@icloud.com">✉️ Email</a> &nbsp;|&nbsp;
+  <a href="https://github.com/Sirio2022">🐙 GitHub</a>
+</p>
 
 <!-- Banner Inferior -->
 <div align="center">
